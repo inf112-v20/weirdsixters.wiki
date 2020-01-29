@@ -15,6 +15,10 @@ Einar: God del programmeringserfaring, Unity, generelt god oversikt. Har program
 Sander: Middels erfaring med programmering. Mye skriveerfaring. Jobber som IT-assistent for UIB. Har programmert et battleship-spill i java tidligere.
  
 Vi har opprettet et project board. Vi har også gjort klart kravene som dette prosjektet har. 
-Vi har valgt å bruke Kanban som prosjektmetodikk fordi det er enklere enn for eksempel Scrum og det passer bra for vår måte å jobbe på. Vi vil også legge vekt på parprogrammering for å oppnå større oversikt og samarbeid.
+Vi har valgt å bruke Kanban som prosjektmetodikk fordi det er enklere enn for eksempel Scrum og det passer bra for vår måte å jobbe på. Vi vil også legge vekt på parprogrammering for å oppnå større oversikt og samarbeid. Vi vil fokusere testing på reglene.
+Når vi programmerer vil vi tilpasse slik at vi helst ikke jobber på samme oppgaver på samme tid slik at vi unngår konflikter. På samme tid vil vi fokusere på å ha lav terskel for å spørre om hjelp. I tillegg vil vi bruke branches og pull-requests slik at vi kan se gjennom hverandres kode og ha problemfrie commits.
+
+Vår hovedkommunikasjonskanal vil være Slack og det er der vi vil organisere møter og kommunisere angående prosjektet.
+Vi skal prøve å holde et møte en gang i uken utenom de obligatoriske gruppene. På møtene skal vi hovedsaklig diskutere ting som vi må ta felles, mens vi kan gjøre oppgaver vi jobber med alene på fritiden.
 
  
