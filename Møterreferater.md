@@ -15,6 +15,6 @@ Einar: God del programmeringserfaring, Unity, generelt god oversikt. Har program
 Sander: Middels erfaring med programmering. Mye skriveerfaring. Jobber som IT-assistent for UIB. Har programmert et battleship-spill i java tidligere.
  
 Vi har opprettet et project board. Vi har også gjort klart kravene som dette prosjektet har. 
-Vi har valgt å bruke Kanban som prosjektmetodikk fordi det er enklere enn for eksempel Scrum og det passer bra for vår måte å jobbe på.
+Vi har valgt å bruke Kanban som prosjektmetodikk fordi det er enklere enn for eksempel Scrum og det passer bra for vår måte å jobbe på. Vi vil også legge vekt på parprogrammering for å oppnå større oversikt og samarbeid.
 
  
