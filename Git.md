@@ -21,7 +21,7 @@ In GitHub Desktop: `Clone a repository from the internet...`
 
 ## Create an issue
 
-Når man oppretter et issue i GitHub får det automatisk et unikt nummer identifiserer den.
+Når man oppretter et issue i GitHub får det automatisk et unikt nummer som identifiserer den.
 
 ## Create branch
 
