@@ -5,7 +5,7 @@ Git er desentralisert, og det er meningen at alle har sin egen kopi av repo-et. 
 ## Terminologi
 
 - Git: Et versjonskontroll-system/program.
-- Repo(sitory): En kopi av en samling kode (som regel et prosjekt) under versjonskontroll.
+- Repo(sitory): En samling kode (som regel et prosjekt) under versjonskontroll.
 - GitHub: En nettside som hoster repos.
 - Remote: Et eksternt repo. Det motsatte av lokal.
 - Pull: Dra kode "ned" fra remote.
