@@ -17,9 +17,22 @@ Git er desentralisert, og det er meningen at alle har sin egen kopi av repo-et. 
 
 ## Clone the repo
 
-Det skal være ganske greit å få til dette. Sjekk evt. dokumentasjonen til klienten.
+In GitHub Desktop: `Clone a repository from the internet...`
+
+## Create an issue
+
+Når man oppretter et issue i GitHub får det automatisk et unikt nummer identifiserer den.
 
 ## Create branch
+
+Når man har et konkret issue å skrive kode for kan man lage en branch ut ifra det.
+Det er en fordel å opprette branches direkte fra GitHub-nettsiden for å forsikre seg om at den brancher ut ifra de siste endringene i kodebasen.
+
+1. Navnet til branchen må referere til issue-nummeret, som skal stå først i navnet.
+
+   F.eks.: `<issue>-<name>` => `123-fix-the-sink`
+
+1. [Slik oppretter man en branch i GitHub](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-and-deleting-branches-within-your-repository#creating-a-branch)
 
 ## Commit code
 
