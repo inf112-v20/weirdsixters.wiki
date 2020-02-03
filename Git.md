@@ -20,7 +20,10 @@ Git er desentralisert, og det er meningen at alle har sin egen kopi av repo-et. 
 
 ### GitHub Desktop
 
-`Clone a repository from the internet...`
+`Clone a repository from the internet...` -> Login -> Select
+
+GitHub krever app access, osv. her, og har ikke automatisk tilgang til inf112-v20, som er merkelig. Jeg har ikke prøve å trykke "request" access.
+
 
 ### IntelliJ IDEA
 
