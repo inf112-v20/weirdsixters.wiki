@@ -30,7 +30,7 @@ Git er desentralisert, og det er meningen at alle har sin egen kopi av repo-et. 
    - Maven
    - GitHub
 1. "Get from Version Control" -> GitHub -> Login
-1. Select inf112-v20/weirdsixters, set directory and click "Clone"
+1. Select `inf112-v20/weirdsixters`, set directory and click "Clone"
 
 ## Create an issue
 
