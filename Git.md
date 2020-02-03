@@ -35,6 +35,10 @@ GitHub krever app access her, og har ikke automatisk tilgang til inf112-v20, som
 1. "Get from Version Control" -> GitHub -> Login
 1. Select `inf112-v20/weirdsixters`, set directory and click "Clone"
 
+### Terminal
+
+I hovedsak bare `git clone <url>`, men man må først sette opp autentisering. Let me know if u want to. -zargot
+
 ## Create an issue
 
 Når man oppretter et issue i GitHub får det automatisk et unikt nummer som identifiserer den.
