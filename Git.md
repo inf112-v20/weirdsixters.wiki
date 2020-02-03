@@ -18,7 +18,19 @@ Git er desentralisert, og det er meningen at alle har sin egen kopi av repo-et. 
 
 ## Clone the repo
 
-In GitHub Desktop: `Clone a repository from the internet...`
+### GitHub Desktop
+
+`Clone a repository from the internet...`
+
+### IntelliJ IDEA
+
+#### In the splash-screen
+
+1. Configure -> Plugins, enable the following:
+   - Maven
+   - GitHub
+1. "Get from Version Control" -> GitHub -> Login
+1. Select inf112-v20/weirdsixters, set directory and click "Clone"
 
 ## Create an issue
 
