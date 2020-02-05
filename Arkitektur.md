@@ -42,8 +42,8 @@ of KEY_PRESSED:
 ```java
 class Renderer {
   Renderer(Vec2 boardSize);
-  void drawTile(TileKind kind);
   void drawBoard(Board board);
+  void drawTile(TileKind kind, Vec2 pos);
   void drawPlayer(Color color, Vec2 pos);
 }
 
