@@ -1,4 +1,4 @@
-Forslag til arkitektur, skrevet i "pseudo-kode"/Nim.
+Forslag til arkitektur, skrevet i "pseudo-kode"/Nim/Java.
 
 ## Typer
 
