@@ -39,9 +39,12 @@ of KEY_PRESSED:
 
 ### Renderer
 
-```nim
-proc newRenderer(boardSize: Vec2)
-proc drawTile(kind: TileKind)
-proc drawBoard(board: Board)
-proc drawPlayer(color: Color; pos: Vec2)
+```java
+class Renderer {
+  Renderer(boardSize: Vec2);
+  void drawTile(kind: TileKind);
+  void drawBoard(board: Board);
+  void drawPlayer(color: Color, pos: Vec2);
+}
+
 ```
