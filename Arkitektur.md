@@ -15,7 +15,7 @@ type
   Vec2 = tuple
     x, y: int
 
-  Board = array[TileKind]
+  Board = array[boardSize, TileKind]
 
   Player = object
     pos: Vec2
