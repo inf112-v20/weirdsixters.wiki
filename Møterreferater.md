@@ -1,5 +1,6 @@
 ## Møtereferat 29.01.20
 ### Deloppgave 1
+#### Alle er tilstedet
 Vi har bestemt oss for gruppenavn (WeirdSixters). I tillegg har vi fordelt roller ut ifra ønske og evne i plenum:
 Frank: Kundekontakt
 Sebastian: HMS ansvarlig
@@ -21,4 +22,6 @@ Når vi programmerer vil vi tilpasse slik at vi helst ikke jobber på samme oppg
 Vår hovedkommunikasjonskanal vil være Slack og det er der vi vil organisere møter og kommunisere angående prosjektet.
 Vi skal prøve å holde et møte en gang i uken utenom de obligatoriske gruppene. På møtene skal vi hovedsaklig diskutere ting som vi må ta felles, mens vi kan gjøre oppgaver vi jobber med alene på fritiden.
 
- 
+## Møtereferat 05.02.20
+####Alle er tilstedet
+
