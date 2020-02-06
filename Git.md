@@ -48,22 +48,24 @@ Når man oppretter et issue i GitHub får det automatisk et unikt nummer som ide
 Når man har et konkret issue å skrive kode for kan man lage en branch ut ifra det.
 Det er en fordel å opprette branches direkte fra GitHub-nettsiden for å forsikre seg om at den brancher ut ifra de siste endringene i kodebasen.
 
-1. Navnet til branchen burde ha dette formatet:
+[Slik oppretter man en branch i GitHub](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-and-deleting-branches-within-your-repository#creating-a-branch)
 
-   `<author>/<issue_id>-<description>` => `zargot/123-fix-the-sink`
+### Branch naming
+
+Navnet til branchen burde ha dette formatet:
+
+`<author>/<issue_id>-<description>` => `zargot/123-fix-the-sink`
    
-   Mange git-klienter lager automatisk en mappe-struktur ut av dette, slik:
-   ```
-   zargot
-   |- 123-fix-the-sink
-   |- 124-what
+Mange git-klienter lager automatisk en mappe-struktur ut av dette, slik:
+```
+zargot
+|- 123-fix-the-sink
+|- 124-what
 
-   tom
-   |- 125-uhm
-   |- 126-right
-   ```
-
-1. [Slik oppretter man en branch i GitHub](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-and-deleting-branches-within-your-repository#creating-a-branch)
+tom
+|- 125-uhm
+|- 126-right
+```
 
 ## Commit code
 
