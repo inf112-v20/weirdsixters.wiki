@@ -11,7 +11,7 @@ Git er desentralisert, og det er meningen at alle har sin egen kopi av repo-et. 
 - Clone: Lage en lokal kopi fra et (som regel remote) repo.
 - Origin: Det vanligste navnet på en ekstern hoved/sentral remote, f.eks. GitHub. Det er der alle henter koden fra, og dit alle pusher koden til.
 - Branch: En kopi av kodebasen med isolerte endringer, med utgangspunkt i master. Utvikling med branches kan visualiseres som en elv som splittes og slås sammen igjen.
-- Master: Hoved-branchen. origin/master er "fasiten", mens lokale kopier av master er ganske overflødig i vårt tilfelle.
+- Master: Hoved-branchen. origin/master er "fasiten", mens den lokale kopien bare speiler den.
 - Merge: Flette sammen to branches til én.
 
 "Pull the code from origin" -> Hent ned de siste endringene fra GitHub, f.eks.
