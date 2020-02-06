@@ -1,4 +1,4 @@
-Git er desentralisert, og det er meningen at alle har sin egen kopi av repo-et. Selv om det er desentralisert så er det best å ha én sentral server som alle andre "bidrar" til ved å lage pull-requests mot serveren. Tenk på det som at det er ett sentralt sandslott som vi alle bygger sammen, men isteden for at alle "klasser" på slottet helt ukontrollert så lager alle små lokale "sand-tårn" som blir review-et av de andre før det blir plassert på slottet.
+Git er desentralisert, og det er meningen at alle har sin egen kopi av repo-et. Selv om det er desentralisert så er det best å ha én sentral server som alle andre "bidrar" til ved å lage pull-requests mot serveren. Tenk på det som at det er ett sentralt sandslott som vi alle bygger sammen, men isteden for at alle "klasser" på slottet helt ukontrollert så lager alle små lokale "sand-tårn" som blir review-et av de andre før de blir plassert på slottet.
 
 ## Terminologi
 
