@@ -56,7 +56,7 @@ Navnet til branchen burde ha dette formatet:
 
 `<author>/<issue_id>-<description>` => `zargot/123-fix-the-sink`
    
-Mange git-klienter lager automatisk en mappe-struktur ut av dette, slik:
+Mange git-klienter lager automatisk en mappe-struktur ut av slashes, slik:
 ```
 zargot
 |- 123-fix-the-sink
@@ -66,6 +66,8 @@ tom
 |- 125-uhm
 |- 126-right
 ```
+
+Issue id-en er bra å ha med fordi det gjør det lettere å identifisere hvilken issue branchen hører til.
 
 ## Commit code
 
