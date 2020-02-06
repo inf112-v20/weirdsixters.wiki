@@ -23,10 +23,10 @@ Vår hovedkommunikasjonskanal vil være Slack og det er der vi vil organisere m�
 Vi skal prøve å holde et møte en gang i uken utenom de obligatoriske gruppene. På møtene skal vi hovedsaklig diskutere ting som vi må ta felles, mens vi kan gjøre oppgaver vi jobber med alene på fritiden.
 
 ## Møtereferat 05.02.20
-####Alle er tilstedet
+#### Alle er tilstedet
 I dag har vi ferdiggjort store deler av tekstdelen til første obligatoriske innlevering. Vi har blitt enig i hvordan vi skal fullføre innleveringen i tide og hvordan vi skal jobbe fremover. Vi forventer å begynne med kodingen på et møte imorgen.
 
 ## Møtereferat 06.02.20
-####Alle er tilstedet
+#### Alle er tilstedet
 I dag har vi fått begynne med kodingen, og er snart i mål. Har delt de gjenværende oppgavene i mellom oss, og rekner med å bli ferdig i løpet av dagen. Gjennom denne dagen så har vi blitt mer komfortable ved å bruke gitHub. Ikke minst, har vi også i dag fått drevet med par-programmering, noe vi syntes var en god måte å jobbe sammen på.  
 
