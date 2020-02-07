@@ -1,6 +1,22 @@
+.. contents::
+
 Git er desentralisert, og det er meningen at alle har sin egen kopi av repo-et. Selv om det er desentralisert så er det best å ha én sentral server som alle andre "bidrar" til ved å lage pull-requests mot serveren. Tenk på det som at det er ett sentralt sandslott som vi alle bygger sammen, men isteden for at alle "klasser" på slottet helt ukontrollert så lager alle små lokale "sand-tårn" som blir review-et av de andre før de blir plassert på slottet.
 
-## Terminologi
+FAQ
+===
+
+Git Pull Failed
+---------------
+"Your local changes would be overwritten by merge."
+
+Du prøver å laste ned de siste endringene og merge dem med dine egne, men du har lokale endringer som vil bli overskrevet. Du må enten commite eller fjerne endringene dine.
+
+- Se endringene i terminalen: `git status`
+- Slette alle lokale endringer: `git checkout --force`
+- Commit: VCS -> Commit
+
+Terminologi
+===========
 
 - Git: Et versjonskontroll-system/program.
 - Repo(sitory): En samling kode (som regel et prosjekt) under versjonskontroll.
@@ -16,41 +32,32 @@ Git er desentralisert, og det er meningen at alle har sin egen kopi av repo-et. 
 
 "Pull the code from origin" -> Hent ned de siste endringene fra GitHub, f.eks.
 
-## Clone the repo
+Clone the repo
+==============
 
-### GitHub Desktop
+In the splash-screen of IntelliJ IDEA:
 
-1. "Clone a repository from the internet..." -> Login
-1. Select -> Set destination -> Clone
-
-GitHub krever app access her, og har ikke automatisk tilgang til inf112-v20, som er merkelig. Jeg har ikke prøvd å trykke "request" access.
-
-### IntelliJ IDEA
-
-#### In the splash-screen
-
-1. Configure -> Plugins, enable the following:
+1. Configure -> Plugins, make sure the following is enabled:
    - Maven
    - GitHub
 1. "Get from Version Control" -> GitHub -> Login
 1. Select `inf112-v20/weirdsixters`, set directory and click "Clone"
 
-### Terminal
-
-I hovedsak bare `git clone <url>`, men man må først sette opp autentisering. Let me know if u want to. -zargot
-
-## Create an issue
+Create an issue
+===============
 
 Når man oppretter et issue i GitHub får det automatisk et unikt nummer som identifiserer den.
 
-## Create branch
+Create branch
+=============
 
 Når man har et konkret issue å skrive kode for kan man lage en branch ut ifra det.
 Det er en fordel å opprette branches direkte fra GitHub-nettsiden for å forsikre seg om at den brancher ut ifra de siste endringene i kodebasen.
 
-[Slik oppretter man en branch i GitHub](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-and-deleting-branches-within-your-repository#creating-a-branch)
+https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-and-deleting-branches-within-your-repository#creating-a-branch
 
-### Branch naming
+Branch naming
+-------------
 
 Navnet til branchen burde ha dette formatet:
 
@@ -69,6 +76,8 @@ tom
 
 Issue id-en er bra å ha med fordi det gjør det lettere å identifisere hvilken issue branchen hører til.
 
-## Commit code
+Commit code
+===========
 
-## Push and create pull request
+Push and create pull request
+============================
