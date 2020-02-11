@@ -1,8 +1,12 @@
 Forslag til arkitektur, skrevet i pseudo-kode.
 
 ## Game
-- render = renderer.render()
-- keyDown
+- networkEvent = players.add(ip, port)
+- keyDown = players.local.move()
+- render =
+  - renderer.drawBoard()
+  - for p in players: renderer.drawSprite(p.sprite, p.position)
+  - renderer.render()
 
 ## Renderer
 - constructor(boardSize)
@@ -12,3 +16,12 @@ Forslag til arkitektur, skrevet i pseudo-kode.
 - drawBoard = orthogonalTiledMapRenderer.render()
 - drawPlayer = drawSprite()
 - drawSprite = spriteBatch.drawSprite()
+
+## Player
+- number
+- ip, port
+
+## Bot
+- sprite
+- position
+- registers
