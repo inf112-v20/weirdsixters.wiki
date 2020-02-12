@@ -30,3 +30,11 @@ methods:
 - sprite
 - position
 - registers
+
+## Statiske ting på banen
+- vegg
+- hull
+- flagg
+- tannhjul
+- laser
+- belter + express
