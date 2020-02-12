@@ -38,9 +38,9 @@ methods:
  - discardCard()
 
 ## class Board
-  grid: Tile[height][width]
-  flags, belts, repairs: ArrayList<Tile>
-  loadingBays: ArrayList<Vector2>
+- grid: Tile[height][width]
+- flags, belts, repairs: ArrayList<Tile>
+- loadingBays: ArrayList<Vector2>
 
 ## class Tile
 - kind: TileKind
