@@ -1,0 +1,1 @@
+Husk å inkludere hvilke java-versjon og at man må importere via maven.
