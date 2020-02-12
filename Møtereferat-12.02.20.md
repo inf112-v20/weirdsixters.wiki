@@ -1,0 +1,3 @@
+## Møtereferat 12.02.20
+
+Ettersom at vi enda ikke hadde fått oblig 2 og at oblig 1 er ferdig så var dagens agenda hovedsaklig å diskutere hvordan vi ville jobbe fremover. Vi gjorde dette ved å planlegge en arkitektur på hvordan koden til spillet vil være bygget opp. Denne kan naturligvis endre seg fremover. Vi fikk også tilbakemelding på oblig 1, noe som viste oss visse ting vi måtte gjøre bedre til neste oblig. Ellers så ble det ikke skrevet noe mer kode, men vi har et klarere bilde på hva som må gjøres for å nå MVP og vi er klar til å fullføre krav som spillet krever.
