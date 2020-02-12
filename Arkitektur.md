@@ -1,6 +1,10 @@
 Forslag til arkitektur, skrevet i pseudo-kode.
 
 ## Game
+fields:
+- deckOfCards
+
+methods:
 - networkEvent = players.add(ip, port)
 - keyDown = players.local.move()
 - render =
@@ -20,6 +24,7 @@ Forslag til arkitektur, skrevet i pseudo-kode.
 ## Player
 - number
 - ip, port
+- cards
 
 ## Bot
 - sprite
