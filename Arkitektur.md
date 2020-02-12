@@ -28,15 +28,6 @@ methods:
   - for p in players: renderer.drawSprite(p.sprite, p.position)
   - renderer.render()
 
-## Renderer
-- constructor(boardSize)
-- render =
-  - drawBoard()
-  - spriteBatch.render()
-- drawBoard = orthogonalTiledMapRenderer.render()
-- drawPlayer = drawSprite()
-- drawSprite = spriteBatch.drawSprite()
-
 ## Player
 - number
 - ip, port
@@ -48,6 +39,6 @@ methods:
 - registers
 
 ## Deck
- - Deck()
- - drawCard()
- - discardCard()
+ - Deck() // fill list with cards and shuffle
+ - drawCard() // pop stack
+ - discardCard() // swap discarded and card lists, then shuffle
