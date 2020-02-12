@@ -37,15 +37,15 @@ methods:
  - drawCard()
  - discardCard()
 
-## class Board =
+## class Board
   grid: Tile[height][width]
   flags, belts, repairs: ArrayList<Tile>
   loadingBays: ArrayList<Vector2>
 
-## class Tile =
-  kind: TileKind
-  subkind: int // 1..8 f.eks.
-  position, direction: Vector2
+## class Tile
+- kind: TileKind
+- subkind: int // 1..8 f.eks.
+- position, direction: Vector2
 
-## enum TileKind =
-  empty, wall, hole, belt, flag, repair
+## enum TileKind
+- empty, wall, hole, belt, flag, repair
