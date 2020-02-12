@@ -3,6 +3,7 @@ Forslag til arkitektur, skrevet i pseudo-kode.
 ## Game
 fields:
 - Deck
+- Board
 
 methods:
 - networkEvent = players.add(ip, port)
@@ -36,10 +37,15 @@ methods:
  - drawCard()
  - discardCard()
 
-## Statiske ting på banen (ENUM)
-- empty
-- vegg
-- hull
-- flagg
-- tannhjul
-- belter + express
+## class Board =
+  grid: Tile[height][width]
+  flags, belts, repairs: ArrayList<Tile>
+  loadingBays: ArrayList<Vector2>
+
+## class Tile =
+  kind: TileKind
+  subkind: int // 1..8 f.eks.
+  position, direction: Vector2
+
+## enum TileKind =
+  empty, wall, hole, belt, flag, repair
