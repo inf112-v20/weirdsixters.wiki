@@ -41,4 +41,4 @@ methods:
 ## Deck
  - Deck() // fill list with cards and shuffle
  - drawCard() // pop stack
- - discardCard() // swap discarded and card lists, then shuffle
+ - discardCard() // swap discarded & current cards, then shuffle
