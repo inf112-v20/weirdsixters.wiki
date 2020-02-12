@@ -2,7 +2,7 @@ Forslag til arkitektur, skrevet i pseudo-kode.
 
 ## Game
 fields:
-- deckOfCards
+- Deck
 
 methods:
 - networkEvent = players.add(ip, port)
@@ -26,15 +26,20 @@ methods:
 - ip, port
 - cards
 
-## Bot
+## Robot
 - sprite
 - position
 - registers
 
-## Statiske ting på banen
+## Deck
+ - Deck()
+ - drawCard()
+ - discardCard()
+
+## Statiske ting på banen (ENUM)
+- empty
 - vegg
 - hull
 - flagg
 - tannhjul
-- laser
 - belter + express
