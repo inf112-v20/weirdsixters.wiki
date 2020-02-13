@@ -1,6 +1,29 @@
 Forslag til arkitektur, skrevet i pseudo-kode.
 
+## Metoder
+
+### Game
+- networkEvent = players.add(ip, port)
+- keyDown = players.local.move()
+- render =
+  - renderer.drawBoard()
+  - for p in players: renderer.drawSprite(p.sprite, p.position)
+  - renderer.render()
+
+
+
+### Deck
+ - Deck() // fill list with cards and shuffle
+ - drawCard() // pop stack
+ - discardCard() // swap discarded & current cards, then shuffle
+
+## Felter
+
 ```
+class Game =
+- board: Board
+- deck: Deck
+
 class Board =
   grid: Tile[height][width]
   flags, belts, repairs: ArrayList<Tile>
@@ -19,32 +42,15 @@ enum CardKind =
 
 class Deck =
   cards, discarded: ArrayList<CardKind>
+
+class Player =
+  number
+  cards
+  ip, port
+
+class Robot =
+  texture
+  position
+  registers
 ```
 
-## Game
-fields:
-- Deck
-- Board
-
-methods:
-- networkEvent = players.add(ip, port)
-- keyDown = players.local.move()
-- render =
-  - renderer.drawBoard()
-  - for p in players: renderer.drawSprite(p.sprite, p.position)
-  - renderer.render()
-
-## Player
-- number
-- ip, port
-- cards
-
-## Robot
-- sprite
-- position
-- registers
-
-## Deck
- - Deck() // fill list with cards and shuffle
- - drawCard() // pop stack
- - discardCard() // swap discarded & current cards, then shuffle
