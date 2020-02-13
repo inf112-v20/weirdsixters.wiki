@@ -18,6 +18,12 @@ Forslag til arkitektur, skrevet i pseudo-kode.
 ## Felter
 
 ```
+enum CardKind =
+  move1, move2, move3, turnRight, turnLeft, ...
+
+enum TileKind =
+  empty, wall, hole, belt, flag, repair
+
 class Game =
   players: ArrayList<Player>
   robots: ArrayList<Robot>  
@@ -33,12 +39,6 @@ class Tile =
   kind: TileKind
   subkind: int // 1..8 f.eks.
   position, direction: Vector2
-
-enum TileKind =
-  empty, wall, hole, belt, flag, repair
-
-enum CardKind =
-  move1, move2, move3, turnRight, turnLeft, ...
 
 class Deck =
   cards, discarded: ArrayList<CardKind>
