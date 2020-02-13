@@ -5,10 +5,7 @@ Forslag til arkitektur, skrevet i pseudo-kode.
 ### Game
 - networkEvent = players.add(ip, port)
 - keyDown = players.local.move()
-- render =
-  - renderer.drawBoard()
-  - for p in players: renderer.drawSprite(p.sprite, p.position)
-  - renderer.render()
+- render = renderer.render()
 
 ### Deck
  - Deck() // fill list with cards and shuffle
@@ -44,9 +41,11 @@ class Deck =
   cards, discarded: ArrayList<CardKind>
 
 class Player =
-  number
-  cards
-  ip, port
+  number: int
+  robot: Robot
+  cards: ArrayList<CardKind>
+  ip: string
+  port: int
 
 class Robot =
   texture
