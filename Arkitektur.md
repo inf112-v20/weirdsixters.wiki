@@ -2,11 +2,6 @@ Forslag til arkitektur, skrevet i pseudo-kode.
 
 ## Funksjoner
 
-### Game
-- networkEvent = players.add(ip, port)
-- keyDown = players.local.move()
-- render = renderer.render()
-
 ### Deck
  - Deck() // fill stack with cards and shuffle
  - drawCard() // (if empty stack: move discarded to stack, then shuffle); pop stack
