@@ -37,8 +37,6 @@ class Player =
   number: int
   robot: Robot
   cards: ArrayList<Card>
-  ip: string
-  port: int
 
 class Robot =
   texture: Texture
