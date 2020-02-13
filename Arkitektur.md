@@ -19,9 +19,11 @@ Forslag til arkitektur, skrevet i pseudo-kode.
 
 ```
 class Game =
+  players: ArrayList<Player>
+  robots: ArrayList<Robot>  
   board: Board
   deck: Deck
-
+  
 class Board =
   grid: Tile[height][width]
   flags, belts, repairs: ArrayList<Tile>
