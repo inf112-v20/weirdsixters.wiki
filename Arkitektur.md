@@ -41,7 +41,7 @@ class Player =
 class Robot =
   texture: Texture
   transform: Transform
-  registers: ArrayList<Card>
+  registers: Card[5]
 
 class Transform =
   position: Vector2
