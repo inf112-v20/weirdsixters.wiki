@@ -34,9 +34,9 @@ class Card =
   value, priority: int
 
 class Player =
-  number: int
-  robot: Robot
+  name, networkSocket, etc...
   cards: ArrayList<Card>
+  robot: Robot
 
 class Robot =
   texture: Texture
