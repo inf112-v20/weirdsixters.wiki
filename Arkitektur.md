@@ -39,8 +39,8 @@ class Player =
   robot: Robot
 
 class Robot =
-  texture: Texture
   transform: Transform
+  texture: Texture
   registers: Card[5]
 
 class Transform =
