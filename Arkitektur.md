@@ -42,6 +42,7 @@ class Robot =
   transform: Transform
   texture: Texture
   registers: Card[5]
+  health: int
 
 class Transform =
   position: Vector2
