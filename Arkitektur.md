@@ -31,11 +31,12 @@ class Board =
   grid: Tile[height][width]
   flags, belts, repairs: ArrayList<Tile>
   loadingBays: ArrayList<Vector2>
+  lasers: ArrayList<Transform>
 
 class Tile =
   kind: TileKind
   subkind: int // 1..8 f.eks.
-  position, direction: Vector2
+  transform: Transform
 
 class Deck =
   stack, discarded: ArrayList<Card>
@@ -52,7 +53,11 @@ class Player =
   port: int
 
 class Robot =
-  texture
-  position
-  registers
+  texture: Texture
+  transform: Transform
+  registers: ArrayList<Card>
+
+class Transform =
+  position: Vector2
+  rotation: float
 ```
