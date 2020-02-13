@@ -50,7 +50,7 @@ class Transform =
   rotation: float
 ```
 
-## Functions
+## Methods
 
 ### Deck
  - Deck() // fill stack with cards and shuffle
