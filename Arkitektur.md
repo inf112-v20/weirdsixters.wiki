@@ -16,6 +16,9 @@ enum TileKind =
 
 enum CardKind =
   move1, move2, move3, turnRight, turnLeft, ...
+
+class Deck =
+  cards, discarded: ArrayList<CardKind>
 ```
 
 ## Game
