@@ -7,7 +7,7 @@ enum CardKind =
   forward, reverse, turn, flip, backup
 
 enum TileKind =
-  empty, wall, hole, belt, flag, repair
+  empty, wall, hole, belt, gear, flag, repair
 
 class Game =
   players: ArrayList<Player>
