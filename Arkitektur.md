@@ -8,15 +8,15 @@ Forslag til arkitektur, skrevet i pseudo-kode.
 - render = renderer.render()
 
 ### Deck
- - Deck() // fill list with cards and shuffle
- - drawCard() // pop stack (if empty: swap discarded & current cards, then shuffle)
- - discardCard()
+ - Deck() // fill stack with cards and shuffle
+ - drawCard() // (if empty stack: move discarded to stack, then shuffle); pop stack
+ - discardCard(card) // add card to discarded pile
 
 ## Data
 
 ```
 enum CardKind =
-  move1, move2, move3, turnRight, turnLeft, ...
+  forward, reverse, turn, flip, backup
 
 enum TileKind =
   empty, wall, hole, belt, flag, repair
@@ -26,7 +26,7 @@ class Game =
   robots: ArrayList<Robot>  
   board: Board
   deck: Deck
-  
+
 class Board =
   grid: Tile[height][width]
   flags, belts, repairs: ArrayList<Tile>
@@ -38,12 +38,16 @@ class Tile =
   position, direction: Vector2
 
 class Deck =
-  cards, discarded: ArrayList<CardKind>
+  stack, discarded: ArrayList<Card>
+
+class Card =
+  kind: CardKind
+  priority, value: int
 
 class Player =
   number: int
   robot: Robot
-  cards: ArrayList<CardKind>
+  cards: ArrayList<Card>
   ip: string
   port: int
 
@@ -52,4 +56,3 @@ class Robot =
   position
   registers
 ```
-
