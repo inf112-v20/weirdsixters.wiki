@@ -54,5 +54,5 @@ class Transform =
 
 ### Deck
  - Deck() // fill stack with cards and shuffle
- - drawCard() // (if empty stack: move discarded to stack, then shuffle); pop stack
+ - drawCard(): Card // (if empty stack: move discarded to stack, then shuffle); pop stack
  - discardCard(card) // add card to discarded pile
