@@ -12,8 +12,8 @@ Forslag til arkitektur, skrevet i pseudo-kode.
 
 ### Deck
  - Deck() // fill list with cards and shuffle
- - drawCard() // pop stack
- - discardCard() // swap discarded & current cards, then shuffle
+ - drawCard() // pop stack (if empty: swap discarded & current cards, then shuffle)
+ - discardCard()
 
 ## Data
 
