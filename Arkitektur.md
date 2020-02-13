@@ -13,6 +13,9 @@ class Tile =
 
 enum TileKind =
   empty, wall, hole, belt, flag, repair
+
+enum CardKind =
+  move1, move2, move3, turnRight, turnLeft, ...
 ```
 
 ## Game
