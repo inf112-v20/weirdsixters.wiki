@@ -1,6 +1,6 @@
 Forslag til arkitektur, skrevet i pseudo-kode.
 
-## Metoder
+## Funksjoner
 
 ### Game
 - networkEvent = players.add(ip, port)
@@ -15,7 +15,7 @@ Forslag til arkitektur, skrevet i pseudo-kode.
  - drawCard() // pop stack
  - discardCard() // swap discarded & current cards, then shuffle
 
-## Felter
+## Data
 
 ```
 enum CardKind =
