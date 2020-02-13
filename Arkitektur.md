@@ -23,7 +23,7 @@ class Board =
 
 class Tile =
   kind: TileKind
-  subkind: int // 1..8 f.eks.
+  subkind: int // {0,1}, {-1,1}, {1..8}, etc. depending on kind
   transform: Transform
 
 class Deck =
