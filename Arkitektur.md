@@ -10,8 +10,6 @@ Forslag til arkitektur, skrevet i pseudo-kode.
   - for p in players: renderer.drawSprite(p.sprite, p.position)
   - renderer.render()
 
-
-
 ### Deck
  - Deck() // fill list with cards and shuffle
  - drawCard() // pop stack
@@ -21,8 +19,8 @@ Forslag til arkitektur, skrevet i pseudo-kode.
 
 ```
 class Game =
-- board: Board
-- deck: Deck
+  board: Board
+  deck: Deck
 
 class Board =
   grid: Tile[height][width]
