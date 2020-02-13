@@ -1,12 +1,5 @@
 Forslag til arkitektur, skrevet i pseudo-kode.
 
-## Funksjoner
-
-### Deck
- - Deck() // fill stack with cards and shuffle
- - drawCard() // (if empty stack: move discarded to stack, then shuffle); pop stack
- - discardCard(card) // add card to discarded pile
-
 ## Data
 
 ```
@@ -56,3 +49,10 @@ class Transform =
   position: Vector2
   rotation: float
 ```
+
+## Functions
+
+### Deck
+ - Deck() // fill stack with cards and shuffle
+ - drawCard() // (if empty stack: move discarded to stack, then shuffle); pop stack
+ - discardCard(card) // add card to discarded pile
