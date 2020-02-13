@@ -42,7 +42,7 @@ class Deck =
 
 class Card =
   kind: CardKind
-  priority, value: int
+  value, priority: int
 
 class Player =
   number: int
