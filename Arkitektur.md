@@ -65,5 +65,5 @@ class Transform =
 
 ### Tile
 - texture(): int // returns spritesheet index (from wallTextureIndex, etc.)
-- wallTextureIndex() // lookup table from tile.value
+- wallTextureIndex() // lookup-table from tile.value
 - isWall(position, fromDir): bool // returns true if kind==wall and wall is facing fromDir
