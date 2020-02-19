@@ -63,7 +63,9 @@ class Transform =
 - drawCard(): Card // (if empty stack: move discarded to stack, then shuffle); pop stack
 - discardCard(card) // add card to discarded pile
 
+### Board
+- isWall(position, fromDir): bool // returns true if kind==wall and wall is facing fromDir
+
 ### Tile
 - texture(): int // returns spritesheet index (from wallTextureIndex, etc.)
 - wallTextureIndex() // lookup-table from tile.value
-- isWall(position, fromDir): bool // returns true if kind==wall and wall is facing fromDir
