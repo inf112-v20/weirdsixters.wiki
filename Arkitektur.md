@@ -2,7 +2,7 @@ Forslag til arkitektur, skrevet i pseudo-kode.
 
 ## Assumptions
 
-- Lasers never face each other
+- Lasers never look at each other (across the map). One laser source per ray.
 
 ## Data
 
@@ -27,8 +27,7 @@ class Board =
 
 class Tile =
   kind: TileKind
-  value: int // belt=[0,1], gear=[-1,1], flag=[0..3], wall=[0..15]
-  transform: Transform
+  value: int // belt=[0,1], gear=[-1,1], flag=[0..3], wall=[0..7]
 
 class Deck =
   stack, discarded: ArrayList<Card>
@@ -63,3 +62,8 @@ class Transform =
 - Deck() // fill stack with cards and shuffle
 - drawCard(): Card // (if empty stack: move discarded to stack, then shuffle); pop stack
 - discardCard(card) // add card to discarded pile
+
+### Tile
+- texture(): int // returns spritesheet index (from wallTextureIndex, etc.)
+- wallTextureIndex() // lookup table from tile.value
+- isWall(position, fromDir): bool // returns true if kind==wall and wall is facing fromDir
