@@ -23,7 +23,7 @@ class Board =
 
 class Tile =
   kind: TileKind
-  value: int // belt={0,1}, gear={-1,1}, flag={1..3}, etc.
+  value: int // belt=[0,1], gear=[-1,1], flag=[0..3], wall=[0..15]
   transform: Transform
 
 class Deck =
