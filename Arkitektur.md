@@ -65,6 +65,7 @@ class Transform =
 - discardCard(card) // add card to discarded pile
 
 ### Board
+- getTile(position): Tile
 - isWall(position, fromDir): bool // returns true if kind==wall and wall is facing fromDir
 
 ### Tile
