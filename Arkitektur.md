@@ -7,7 +7,7 @@ enum CardKind =
   forward, reverse, turn, flip, backup
 
 enum TileKind =
-  empty, wall, hole, belt, gear, flag, repair
+  empty, wall, hole, belt, gear, flag, wrench
 
 class Game =
   players: ArrayList<Player>
@@ -17,13 +17,13 @@ class Game =
 
 class Board =
   grid: Tile[height][width]
-  flags, belts, repairs: ArrayList<Tile>
+  flags, belts, wrenches: ArrayList<Tile>
   loadingBays: ArrayList<Vector2>
   lasers: ArrayList<Transform>
 
 class Tile =
   kind: TileKind
-  subkind: int // {0,1}, {-1,1}, {1..8}, etc. depending on kind
+  value: int // belt={0,1}, gear={-1,1}, flag={1..3}, etc.
   transform: Transform
 
 class Deck =
