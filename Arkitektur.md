@@ -1,5 +1,9 @@
 Forslag til arkitektur, skrevet i pseudo-kode.
 
+## Assumptions
+
+- Lasers never face each other
+
 ## Data
 
 ```
@@ -19,7 +23,7 @@ class Board =
   grid: Tile[height][width]
   flags, belts, wrenches: ArrayList<Tile>
   loadingBays: ArrayList<Vector2>
-  lasers: ArrayList<Transform>
+  lasers: ArrayList<Laser>
 
 class Tile =
   kind: TileKind
@@ -44,6 +48,10 @@ class Robot =
   registers: Card[5]
   health: int
 
+class Laser =
+  transform: Transform
+  isDouble: bool
+
 class Transform =
   position: Vector2
   rotation: float
@@ -52,6 +60,6 @@ class Transform =
 ## Methods
 
 ### Deck
- - Deck() // fill stack with cards and shuffle
- - drawCard(): Card // (if empty stack: move discarded to stack, then shuffle); pop stack
- - discardCard(card) // add card to discarded pile
+- Deck() // fill stack with cards and shuffle
+- drawCard(): Card // (if empty stack: move discarded to stack, then shuffle); pop stack
+- discardCard(card) // add card to discarded pile
