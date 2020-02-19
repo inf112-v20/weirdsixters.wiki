@@ -59,12 +59,16 @@ class Transform =
 
 ## Methods
 
+### Game
+- importTilemap(map): Tile[][] // converts tilemap to grid of tiles
+
 ### Deck
 - Deck() // fill stack with cards and shuffle
 - drawCard(): Card // (if empty stack: move discarded to stack, then shuffle); pop stack
 - discardCard(card) // add card to discarded pile
 
 ### Board
+- Board(Tile[][])
 - getTile(position): Tile
 - isWall(position, fromDir): bool // returns true if kind==wall and wall is facing fromDir
 
