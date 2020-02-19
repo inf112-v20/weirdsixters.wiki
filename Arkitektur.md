@@ -21,13 +21,14 @@ class Game =
 
 class Board =
   grid: Tile[height][width]
-  flags, belts, wrenches: ArrayList<Tile>
+  belts, flags, wrenches: ArrayList<Tile>
   loadingBays: ArrayList<Vector2>
   lasers: ArrayList<Laser>
 
 class Tile =
   kind: TileKind
   value: int // belt=[0,1], gear=[-1,1], flag=[0..3], wall=[0..7]
+  transform: Transform
 
 class Deck =
   stack, discarded: ArrayList<Card>
