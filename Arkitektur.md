@@ -75,3 +75,7 @@ class Transform =
 ### Tile
 - texture(): int // returns spritesheet index (from wallTextureIndex, etc.)
 - wallTextureIndex() // lookup-table from tile.value
+
+### Transform
+- direction(): Vector2 // returns a normalized direction
+- rotation(): float // returns the orientation in radians
