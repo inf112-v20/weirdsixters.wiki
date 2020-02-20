@@ -1,1 +1,2 @@
-Husk å inkludere hvilke java-versjon og at man må importere via maven.
+- Husk å inkludere hvilke java-versjon og at man må importere via maven.
+- Fjerne ubrukt kode på før hver oblig leveres inn.
