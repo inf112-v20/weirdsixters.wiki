@@ -1,3 +1,3 @@
 - Husk å inkludere hvilke java-versjon og at man må importere via maven.
 - Fjerne ubrukt kode på før hver oblig leveres inn.
-- Dokumentere manuelle tester og nevne at vi også bruker asserts.
+- Dokumentere manuelle tester og nevne at vi også bruker asserts (og dokumentere hvordan man slår dem på).
