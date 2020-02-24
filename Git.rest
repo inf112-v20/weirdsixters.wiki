@@ -51,10 +51,19 @@ Når man oppretter et issue i GitHub får det automatisk et unikt nummer som ide
 Create branch
 =============
 
-Når man har et konkret issue å skrive kode for kan man lage en branch ut ifra det.
-Det er en fordel å opprette branches direkte fra GitHub-nettsiden for å forsikre seg om at den brancher ut ifra de siste endringene i kodebasen.
+Man kan enten lage branch i GitHub eller lokalt i IntelliJ.
 
-https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-and-deleting-branches-within-your-repository#creating-a-branch
+Github:
+
+1. https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-and-deleting-branches-within-your-repository#creating-a-branch
+1. Sync: IntelliJ -> VCS -> Git -> Fetch
+1. Checkout: IntelliJ -> Nederst til høyre -> `origin/<name>`
+
+IntelliJ:
+
+1. Checkout master
+1. VCS -> Update project
+1. IntelliJ -> Nederst til høyre -> New branch
 
 Branch naming
 -------------
