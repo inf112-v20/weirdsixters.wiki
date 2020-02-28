@@ -1,5 +1,5 @@
 - Joakim: Lead programmer
 - Einar: Teamleader
 - Frank: Kundekontakt
-- Sebastian: Prosjektansvarlig
+- Sebastian: Taskmaster
 - Sander: Sekretær
