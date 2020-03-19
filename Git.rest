@@ -90,7 +90,7 @@ Commit code
 
 Peer-programming
 ----------------
-Additional GitHub-users can be included in a commit by adding a `Co-authored-by` line at the end of the commit message with their GitHub-email:
+Additional GitHub-users can be included in a commit by adding a "Co-authored-by:" line at the end of the commit message with their name and GitHub-email:
 ```
 fixed something
 
