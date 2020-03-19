@@ -92,7 +92,7 @@ Peer-programming
 ----------------
 Additional GitHub-users can be included in a commit by adding this line at the end of the commit message:
 
-`Co-authored-by: <username> <<username@users.noreply.github.com>>`
+`Co-authored-by: <username> <username>@users.noreply.github.com`
 
 Example:
 ```
