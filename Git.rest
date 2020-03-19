@@ -88,5 +88,18 @@ Issue id-en er bra å ha med fordi det gjør det lettere å identifisere hvilken
 Commit code
 ===========
 
+Peer-programming
+----------------
+Additional GitHub-users can be included in a commit by adding this line at the end of the commit message:
+
+`Co-authored-by: <username> <<username@users.noreply.github.com>>`
+
+Example:
+```
+fixed something
+
+Co-authored-by: bob <bob@users.noreply.github.com>
+```
+
 Push and create pull request
 ============================
