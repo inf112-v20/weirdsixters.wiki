@@ -1,0 +1,3 @@
+## Møtereferat 25.03.20
+#### Alle er tilstedet
+Dette møtet ble holdt over discord og vi gikk over tekstsvarene til neste innlevering. Vi tok for oss en og en oppgave og svarte på den i plenum mens sekretæren skrev ned. Da tiden var over så hadde vi fått gjort nesten alt var nødvendig før neste innlevering med unntak av noen mindre issues og et klassediagram. Vi er likevel i rute til innlevering nr. 3.
