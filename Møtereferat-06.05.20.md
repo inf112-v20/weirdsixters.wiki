@@ -1,0 +1,3 @@
+## Møtereferat 06.05.20
+#### Alle er tilstedet
+Dette var det siste obligatoriske møtet før siste innleveringen. Vi brukte det på å se over situasjonen vår. Vi så at vi fortsatt har noen features (som powerdown og wrench funksjonalitet) som hadde vært bra å ha med så vi deler dem ut og prøver å få implementert dem før innleveringen om to dager. Vi har også litt testing som vi må få unnagjort. Ellers så gikk vi gjennom tekstdelen av innleveringen og svarte på alle spørsmålene som ble stilt. Mer ble ikke gjort på dette møtet.
